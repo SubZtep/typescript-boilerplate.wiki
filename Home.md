@@ -25,7 +25,7 @@
    $ yarn
    ```
 
-5. _(Optional)_ Check [:construction: quickstart tutorial](../Quickstart) for recommended files to create.
+5. _(Optional)_ Check [:construction: quickstart tutorial](./Quickstart) for recommended files to create.
 
 3. _(Optional)_ Keep your repository up-to-date:
    ```sh
